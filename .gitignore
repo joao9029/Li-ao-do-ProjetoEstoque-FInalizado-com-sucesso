@@ -1,0 +1,39 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Arquivos compilados
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Arquivos temporários
+*.tmp
+*.log
+*.cache
+
+# Arquivos de publicação
+publish/
+Publish/
+
+# Backup
+*.bak
+*.old
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Pacotes e dependências
+packages/
+
+# Configurações locais
+appsettings.Development.json
